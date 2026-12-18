@@ -2,7 +2,7 @@
 layout: pages/actualites.liquid
 title: News | FIRSI
 seo:
-  description: "Follow FIRSI's news: scholar profiles, scholarship campaigns, events and annual reports from the Ibn Rochd Foundation for Sciences and Innovation in Morocco."
+  description: "Follow FIRSI's news: scholarship recipient profiles, scholarship campaigns, events and annual reports from the Ibn Rochd Foundation for Sciences and Innovation in Morocco."
 breadcrumb:
   current: News
 hero:

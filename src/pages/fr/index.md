@@ -3,7 +3,7 @@ layout: pages/index.liquid
 title: Accueil | FIRSI
 footer_logo_small: true
 seo:
-  description: "La FIRSI, adossée à l'UM6P, accompagne les étudiants d'excellence vers les meilleures formations scientifiques marocaines et internationales grâce à ses bourses."
+  description: "La FIRSI, adossée à l'UM6P, accompagne les étudiants d'excellence vers les meilleures formations d'ingénieurs marocaines et internationales grâce à ses bourses."
 hero:
   image: /assets/img/accueil-etudiantes.jpg
   image_alt: Étudiantes UM6P
@@ -13,7 +13,7 @@ hero:
     avant: qui feront l'
     valeur: Afrique de demain
     apres: ""
-  texte: Adossée à l'Université Mohammed VI Polytechnique, la FIRSI accompagne les étudiants d'excellence vers les meilleures formations scientifiques marocaines et internationales.
+  texte: Adossée à l'Université Mohammed VI Polytechnique, la FIRSI accompagne les étudiants d'excellence vers les meilleures formations d'ingénieurs marocaines et internationales.
   bouton_principal:
     texte: Candidater à une bourse
     icone: fa-graduation-cap
@@ -66,36 +66,36 @@ programmes:
     texte: Voir tous les programmes
     page: programme-lycee
   cartes:
-    - titre: Lycées d'Excellence Mohammed 6
+    - titre: Les Lycées Mohammed VI d'Excellence
       texte: Accompagnement des lycéens talentueux vers les grandes filières scientifiques.
       badge: LM6E
       image: /assets/img/devanture.jpg
-      image_alt: Lycées d'Excellence Mohammed 6
+      image_alt: Lycées Mohammed VI d'Excellence
       lien_texte: Découvrir
       page: programme-lycee
     - titre: UM6P
-      texte: Bourses pour intégrer l'Université Mohammed VI Polytechnique, référence africaine en sciences.
+      texte: Intégrer l'Université Mohammed VI Polytechnique, hub d'excellence qui forme une nouvelle génération de leaders engagés.
       badge: UM6P
       image: /assets/img/um6p.png
       image_alt: UM6P
       lien_texte: Découvrir
       page: programme-um6p
     - titre: Grandes écoles d'ingénieurs françaises
-      texte: Soutien complet pour rejoindre les meilleures grandes écoles d'ingénieurs en France.
+      texte: Intégrer les grandes écoles d'ingénieurs françaises, références internationales qui forment les ingénieurs et décideurs de demain.
       badge: GEF
       image: /assets/img/19-fondationibnrochd-min.jpg
       image_alt: Grandes écoles d'ingénieurs françaises
       lien_texte: Découvrir
       page: programme-gef
     - titre: Grandes écoles d'ingénieurs marocaines
-      texte: Accompagnement pour intégrer les grandes écoles d'ingénieurs marocaines.
+      texte: Intégrer les grandes écoles d'ingénieurs marocaines, socle d'une génération d'ingénieurs au service du Maroc.
       badge: GEM
       image: /assets/img/ecole-mohammadia-ingenieurs-rabat.jpg
       image_alt: École Mohammadia d'Ingénieurs, Rabat
       lien_texte: Découvrir
       page: programme-gem
 temoignages_section:
-  surtitre: Série Trajectoires
+  surtitre: Trajectoires
   titre:
     avant: Du LM6E aux
     valeur: grandes écoles d'ingénieurs

@@ -2,7 +2,7 @@
 layout: pages/mission.liquid
 title: Mission | FIRSI
 seo:
-  description: "The Ibn Rochd Foundation for Sciences and Innovation identifies, mentors and supports talented young Moroccans on their path to leading scientific institutions."
+  description: "FIRSI is committed to equal opportunity and social diversity, awarding scholarships to deserving talent and opening access to pathways of excellence."
 breadcrumb:
   parents:
     - label: The Foundation
@@ -14,7 +14,7 @@ hero:
     avant: Our
     valeur: Mission
     apres: ""
-  texte: Identifying, mentoring, and supporting talented young Moroccans on their path to the world's leading scientific institutions, in Morocco and abroad.
+  texte: FIRSI is committed to equal opportunity and social diversity, awarding scholarships to deserving talent and opening access to pathways of excellence.
 intro:
   surtitre: Who We Are
   titre:
@@ -35,5 +35,5 @@ cartes:
     texte: Excellence, equity, inclusion, and social diversity. FIRSI believes that talent knows no social boundaries, and is committed to removing financial barriers so every student can realize their full potential.
   - icone: fa-globe-africa
     titre: Impact 2026–2027
-    texte: 4,910 Scholars supported, including 1,715 new ones, 59% women, and 20 nationalities represented.
+    texte: 4,910 scholarship recipients supported, including 1,715 new ones, 59% women, and 20 nationalities represented.
 ---

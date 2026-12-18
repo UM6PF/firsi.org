@@ -105,13 +105,13 @@ contribuer:
   cartes:
     - icone: fa-chalkboard-teacher
       titre: Become a Speaker
-      texte: Share your expertise at our events, workshops, or coaching sessions. Your journey is a resource for today's Scholars.
+      texte: Share your expertise at our events, workshops, or coaching sessions. Your journey is a resource for today's scholarship recipients.
       lien:
         texte: Offer to Speak
         page: contact
     - icone: fa-microphone-alt
       titre: Share Your Story
-      texte: Tell us about your journey. Take part in our profile series or our Inspiring Journeys events to inspire the next generation of Scholars.
+      texte: Tell us about your journey. Take part in our profile series or our Inspiring Journeys events to inspire the next generation of scholarship recipients.
       lien:
         texte: Share My Story
         page: contact

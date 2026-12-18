@@ -2,7 +2,7 @@
 layout: pages/partenaires.liquid
 title: Partners | FIRSI
 seo:
-  description: "FIRSI's academic partners: leading French engineering and business schools and Moroccan institutions of excellence that welcome the Foundation's Scholars."
+  description: "FIRSI's academic partners: top French and Moroccan engineering schools and institutions of excellence that welcome the Foundation's scholarship recipients."
 breadcrumb:
   parents:
     - label: The Foundation
@@ -14,7 +14,7 @@ hero:
     avant: Our
     valeur: Academic Partners
     apres: ""
-  texte: FIRSI relies on a network of outstanding academic partners in France and Morocco, who welcome our Scholars and share our vision of quality education.
+  texte: FIRSI relies on a network of outstanding academic partners in France and Morocco, who welcome our scholarship recipients and share our vision of quality education.
 groupes:
   - surtitre: France
     titre:
@@ -69,7 +69,7 @@ groupes:
         logo: /assets/img/logo-lycee-mohammed-vi.png
         logo_alt: Mohammed VI Excellence High School
       - nom: Mohammed VI Excellence High School
-        lieu: Laayoune
+        lieu: Laâyoune
         logo: /assets/img/logo-lycee-mohammed-vi.png
         logo_alt: Mohammed VI Excellence High School
 cta:

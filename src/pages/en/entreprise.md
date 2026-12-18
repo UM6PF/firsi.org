@@ -44,14 +44,14 @@ modalites:
         - texte: Tax receipt (per Moroccan regulations)
     - icone: fa-briefcase
       titre: Skills-Based Sponsorship
-      texte: Make your experts available for workshops, talks, or coaching sessions for our Scholars.
+      texte: Make your experts available for workshops, talks, or coaching sessions for our scholarship recipients.
       elements:
         - texte: Industry and career workshops
         - texte: Mock interviews
         - texte: Company visits
     - icone: fa-handshake
       titre: Recruitment Partnership
-      texte: Get priority access to our Scholars' and alumni's profiles for your internship and job openings.
+      texte: Get priority access to our scholarship recipients' and alumni's profiles for your internship and job openings.
       elements:
         - texte: Exclusive job postings
         - texte: Participation in FIRSI career fairs

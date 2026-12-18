@@ -35,9 +35,9 @@ impact:
   titre: The Impact of Your Donation
   elements:
     - montant: €500
-      texte: Covers one month of a Scholar's living allowance in France
+      texte: Covers one month of a scholarship recipient's living allowance in France
     - montant: €2,000
-      texte: Funds a Scholar's annual round-trip flight
+      texte: Funds a scholarship recipient's annual round-trip flight
     - montant: €10,000
       texte: Covers a full year of scholarship for one student
     - montant: €50,000

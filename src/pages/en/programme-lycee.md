@@ -2,7 +2,7 @@
 layout: pages/programme.liquid
 title: Mohammed VI Excellence High Schools | FIRSI
 seo:
-  description: "FIRSI Scholarships for students at the Mohammed VI Excellence High Schools: tuition and living costs covered on the Benguerir, Rabat and Laayoune campuses."
+  description: "FIRSI Scholarships for students at the Mohammed VI Excellence High Schools: tuition and living costs covered on the Benguerir, Rabat and Laâyoune campuses."
 breadcrumb:
   parents:
     - label: Our Programs
@@ -15,7 +15,7 @@ hero:
     avant: Mohammed VI
     valeur: Excellence High Schools
     apres: ""
-  texte: "FIRSI supports the most deserving students in the Excellence High Schools network — science and technology institutions with integrated residential campuses, born of a public-private partnership led by the OCP Foundation."
+  texte: "FIRSI supports the most deserving students in the Excellence High Schools network — science and technology institutions with integrated residential campuses."
   boutons:
     - texte: Apply
       icone: fa-graduation-cap
@@ -26,12 +26,13 @@ hero:
 intro:
   surtitre: The Program
   titre:
-    avant: An Exceptional Education,
+    avant: Exceptional Education,
     valeur: Rooted in Morocco
     apres: ""
   paragraphes:
-    - texte: "Built on three founding convictions — academic excellence, social impact, and national reach — the Mohammed VI Excellence High Schools are shaping a new generation of Moroccan talent bound for the top schools in Morocco and abroad."
-    - texte: "Their teaching, enriched by internationally inspired approaches, prepares students for the most selective entrance exams. The Lydex in Benguerir regularly ranks among the institutions with the most admissions to École Polytechnique, alongside renowned French preparatory classes."
+    - texte: "Because merit and excellence are values it shares, FIRSI awards scholarships to students admitted to LM6E in Benguerir, for its upper secondary program in science and technology and its preparatory classes for top engineering schools; to LYDEX in Rabat, for its academic excellence and athletic excellence tracks; and to the Lycée d'Excellence de Laâyoune, for its science track."
+    - texte: "Applications are part of the admission process. They are assessed on two criteria: family income and the student's merit, based on academic results and entrance exam performance."
+    - texte: "The scholarship is maintained for the full duration of studies, provided the student continues to achieve excellent results and the family's financial situation remains stable."
   image: /assets/img/programme-lycee.jpg
   image_alt: Mohammed VI Excellence High School — Benguerir
 cartes:
@@ -65,7 +66,7 @@ reseau:
       lien:
         texte: lydex-rabat.ma
         url: https://lydex-rabat.ma
-    - ville: Laayoune
+    - ville: Laâyoune
       accent: false
       titre: Lydex — Southern Roots
       texte: "Recently opened on the Foum El Oued campus. The same academic standards as the network's other two institutions, with strong ties to the Kingdom's southern region."
