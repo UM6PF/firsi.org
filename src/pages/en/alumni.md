@@ -15,6 +15,7 @@ hero:
     apres: ""
   texte: Graduates thanks to FIRSI, they are now engineers, researchers, and entrepreneurs in more than 15 countries around the world.
 reseau:
+  masquer: true
   surtitre: Global Network
   titre:
     avant: Our Alumni

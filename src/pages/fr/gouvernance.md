@@ -22,7 +22,7 @@ intro:
     valeur: gouvernance
     apres: ""
 contact:
-  texte: "Pour toute demande relative à la gouvernance et aux rapports annuels :"
+  texte: "Pour toute demande relative à la gouvernance :"
   bouton: Nous contacter
   page: contact
 ---

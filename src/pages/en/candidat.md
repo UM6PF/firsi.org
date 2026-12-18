@@ -62,8 +62,6 @@ admission:
       texte: "Apply online with the scholarship application form, signed, with the signature certified, and all supporting documents."
     - titre: Receive your final scholarship percentage
       texte: "The school will notify you. You then confirm your enrollment."
-    - titre: FIRSI review
-      texte: "After the start of the school year, FIRSI verifies that your application is in order."
   note: "Good to know: your estimated percentage is based on the information you provide; your final percentage is based on your supporting documents. It may be revised after FIRSI's review."
 grandes_ecoles:
   surtitre: Top Engineering Schools in France and Morocco

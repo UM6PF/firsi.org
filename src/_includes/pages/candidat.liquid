@@ -57,7 +57,7 @@ Cartes programmes : le bouton « Candidater » n'apparaît que si son adresse (c
   <div id="pendant-admission" class="mb-5">
     <p class="fr-label" data-editable="text" data-type="span" data-prop="admission.surtitre">{{ admission.surtitre }}</p>
     <h2 class="heading-lg mb-4">{% include "partials/hl.liquid", t: admission.titre, prop: "admission.titre", tag: "span" %}</h2>
-    <div class="row row-cols-1 row-cols-md-3 row-cols-xl-5 g-3 mb-4" data-editable="array" data-prop="admission.etapes">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-3 mb-4" data-editable="array" data-prop="admission.etapes">
 {%- for e in admission.etapes %}
       <div class="col" data-editable="array-item">
         <div class="fr-card cand-step">
