@@ -16,6 +16,8 @@ section: communaute
 
 <div class="container py-5">
 
+{%- comment %} Section « Nos alumni dans le monde » : masquée si reseau.masquer est vrai (carte et script compris). {% endcomment %}
+{%- unless reseau.masquer %}
   <!-- Compteurs globaux -->
   <p class="fr-label" data-editable="text" data-type="span" data-prop="reseau.surtitre">{{ reseau.surtitre }}</p>
   <h2 class="heading-lg mb-4">{% include "partials/hl.liquid", t: reseau.titre, prop: "reseau.titre", tag: "span" %}</h2>
@@ -103,6 +105,8 @@ section: communaute
   <p style="font-size:12px;color:var(--muted);font-style:italic;margin-bottom:2.5rem" data-editable="text" data-type="text" data-prop="carte.avertissement">{{ carte.avertissement }}</p>
 {%- endif %}
 
+{%- endunless %}
+
   <!-- ══ CONTRIBUTION ══ -->
   <div style="margin-top:2rem;margin-bottom:2.5rem">
     <p class="fr-label" data-editable="text" data-type="span" data-prop="contribuer.surtitre">{{ contribuer.surtitre }}</p>
@@ -133,6 +137,7 @@ section: communaute
 
 {% include "partials/footer.liquid" %}
 {% include "partials/scripts.liquid" %}
+{%- unless reseau.masquer %}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
@@ -270,3 +275,4 @@ d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(w
   });
 });
 </script>
+{%- endunless %}

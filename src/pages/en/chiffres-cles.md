@@ -27,8 +27,6 @@ chiffres:
       libelle: abroad
     - nombre: "7"
       libelle: partner schools in France
-    - nombre: "2020"
-      libelle: year founded
 # Animated counters: final value (number), suffix shown after the number, animation duration in milliseconds.
 compteurs:
   - valeur: 4910

@@ -1,4 +1,5 @@
 ---
+noindex: true
 layout: pages/entreprise.liquid
 title: I'm a Company / Partner | FIRSI
 seo:

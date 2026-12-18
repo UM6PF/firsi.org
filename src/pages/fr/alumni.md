@@ -15,6 +15,7 @@ hero:
     apres: ""
   texte: Diplômés grâce à la FIRSI, ils sont aujourd'hui ingénieurs, chercheurs, entrepreneurs, dans plus de 15 pays à travers le monde.
 reseau:
+  masquer: true
   surtitre: Réseau mondial
   titre:
     avant: Nos alumni

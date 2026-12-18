@@ -34,7 +34,7 @@ section: communaute
   <!-- Chiffres secondaires -->
   <div class="row g-3" data-editable="array" data-prop="chiffres.elements">
 {%- for s in chiffres.elements %}
-    <div class="col-6 col-md-3" data-editable="array-item"><div class="fr-stat"><span class="fr-stat-num" data-editable="text" data-type="span" data-prop="nombre">{{ s.nombre }}</span><div class="fr-stat-label" data-editable="text" data-type="span" data-prop="libelle">{{ s.libelle }}</div></div></div>
+    <div class="{% if chiffres.elements.size == 3 %}col-12 col-sm-4{% else %}col-6 col-md-3{% endif %}" data-editable="array-item"><div class="fr-stat"><span class="fr-stat-num" data-editable="text" data-type="span" data-prop="nombre">{{ s.nombre }}</span><div class="fr-stat-label" data-editable="text" data-type="span" data-prop="libelle">{{ s.libelle }}</div></div></div>
 {%- endfor %}
   </div>
 

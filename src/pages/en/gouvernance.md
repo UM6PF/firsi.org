@@ -22,7 +22,7 @@ intro:
     valeur: Bodies
     apres: ""
 contact:
-  texte: "For any inquiries regarding governance or annual reports:"
+  texte: "For any inquiries regarding governance:"
   bouton: Contact Us
   page: contact
 ---

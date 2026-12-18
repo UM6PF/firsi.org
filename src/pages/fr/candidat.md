@@ -63,8 +63,6 @@ admission:
       texte: "En ligne, avec le formulaire de demande signé et légalisé et l'ensemble des pièces justificatives."
     - titre: Recevez votre taux définitif
       texte: "L'établissement vous le communique. Vous confirmez ensuite votre inscription."
-    - titre: Contrôle FIRSI
-      texte: "Après la rentrée, la FIRSI vérifie la conformité de votre dossier."
   note: "Bon à savoir : le taux simulé repose sur vos déclarations, le taux définitif sur vos justificatifs. Il peut être révisé après le contrôle FIRSI."
 grandes_ecoles:
   surtitre: Grandes écoles en France et au Maroc
