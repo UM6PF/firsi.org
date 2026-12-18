@@ -2,7 +2,7 @@
 layout: pages/alumni.liquid
 title: Alumni | FIRSI
 seo:
-  description: "FIRSI alumni are engineers, researchers and entrepreneurs in more than 15 countries. Explore the network and get involved: speak, share job openings, tell your story, refer talent."
+  description: "FIRSI alumni are engineers, researchers and entrepreneurs. Explore the network and get involved: speak, share job openings, tell your story, refer talent."
 breadcrumb:
   parents: []
   current: Alumni
@@ -13,7 +13,7 @@ hero:
     avant: Our Alumni
     valeur: Make a Difference
     apres: ""
-  texte: Graduates thanks to FIRSI, they are now engineers, researchers, and entrepreneurs in more than 15 countries around the world.
+  texte: Graduates thanks to FIRSI, they are now engineers, researchers, and entrepreneurs.
 reseau:
   masquer: true
   surtitre: Global Network
