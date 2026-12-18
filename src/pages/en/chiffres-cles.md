@@ -2,7 +2,7 @@
 layout: pages/chiffres-cles.liquid
 title: Key Figures | FIRSI
 seo:
-  description: "FIRSI by the numbers: 4,910 Scholars in 2026-2027, including 1,715 new ones, 59% women, 20 nationalities and 9,832 young people supported in Morocco and abroad."
+  description: "FIRSI by the numbers: 4,910 scholarship recipients in 2026-2027, including 1,715 new ones, 59% women, 20 nationalities and 9,832 young people supported in Morocco and abroad."
 breadcrumb:
   parents: []
   current: Key Figures
@@ -27,18 +27,16 @@ chiffres:
       libelle: abroad
     - nombre: "7"
       libelle: partner schools in France
-    - nombre: "2020"
-      libelle: year founded
 # Animated counters: final value (number), suffix shown after the number, animation duration in milliseconds.
 compteurs:
   - valeur: 4910
     suffixe: ""
     duree: 1800
-    libelle: 2026–2027 Scholars (new and renewed)
+    libelle: 2026–2027 scholarship recipients (new and renewed)
   - valeur: 59
     suffixe: "%"
     duree: 1800
-    libelle: Women Scholars 2026–2027
+    libelle: Women scholarship recipients 2026–2027
   - valeur: 20
     suffixe: ""
     duree: 1400

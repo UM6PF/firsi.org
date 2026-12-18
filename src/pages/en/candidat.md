@@ -2,108 +2,91 @@
 layout: pages/candidat.liquid
 title: Apply | FIRSI
 seo:
-  description: "How to apply for a FIRSI scholarship: the 4 steps of the process, eligibility criteria, the documents required for each program and answers to your questions."
+  description: "Apply for a FIRSI scholarship: find your program (excellence high schools, UM6P, top engineering schools in France and Morocco) and follow the steps of your application."
 breadcrumb:
   current: Apply
 hero:
-  etiquette: Application
+  etiquette: Apply
   titre:
-    avant: How to
-    valeur: Apply
+    avant: Your FIRSI Scholarship
+    valeur: Starts Here
     apres: ""
-  texte: The process, criteria, and required documents — everything you need to know before submitting your application.
-etapes:
-  surtitre: Process
+  texte: "FIRSI supports deserving students from high school through top engineering schools. Scholarships are awarded on two criteria: merit and family income. Find your program and follow the steps."
+programmes:
+  surtitre: Your Program
   titre:
-    avant: The 4 Steps of
-    valeur: the Application
-    apres: ""
-  elements:
-    - titre: Platform Opens
-      texte: The application platform opens according to a schedule specific to each program. Follow our news to be informed as soon as it opens.
-    - titre: Application Assembly
-      texte: Fill out the online form and attach the required documents. Documents vary by program — see the table below.
-    - titre: Application Review
-      texte: The Selection Committee reviews each application. Shortlisted candidates are invited to an individual interview.
-    - titre: Results Announcement
-      texte: Each candidate receives an individual response by email. If admitted, a confirmation period is granted.
-criteres:
-  surtitre: Eligibility Criteria
-  titre:
-    avant: What We
-    valeur: Look For
-    apres: ""
+    avant: Which Program Is
+    valeur: Right for You
+    apres: "?"
   cartes:
-    - icone: fa-star
-      titre: Academic Excellence
-      texte: FIRSI is intended for students who rank among the best in their class. Academic excellence is the primary selection criterion, regardless of the track or institution targeted.
-    - icone: fa-users
-      titre: Financial Need
-      texte: The scholarship is primarily intended for students whose family situation prevents them from financing their studies under the best conditions. Merit alone isn't enough in the face of financial obstacles.
-documents:
-  surtitre: Required Documents
+    - icone: fa-school
+      titre: I'm Entering an Excellence High School
+      texte: "For students admitted to LM6E, LYDEX Rabat, or the Lycée d'Excellence de Laâyoune."
+      candidater_texte: Apply →
+      candidater_url: ""
+      decouvrir_texte: Explore the Program
+      page: programme-lycee
+    - icone: fa-university
+      titre: I'm Joining UM6P
+      texte: "For applicants shortlisted by Mohammed VI Polytechnic University."
+      candidater_texte: Apply →
+      candidater_url: ""
+      decouvrir_texte: Explore the Program
+      page: programme-um6p
+    - icone: fa-graduation-cap
+      titre: I'm Joining a Top Engineering School in France
+      texte: "For graduates of preparatory classes admitted through competitive entrance exams to an eligible school."
+      candidater_texte: Apply →
+      candidater_url: ""
+      decouvrir_texte: Explore the Program
+      page: programme-gef
+    - icone: fa-user-graduate
+      titre: I'm Joining a Top Engineering School in Morocco
+      texte: "For graduates of LM6E's preparatory classes admitted through the Concours National Commun (CNC), Morocco's national entrance exam."
+      candidater_texte: Apply →
+      candidater_url: ""
+      decouvrir_texte: Explore the Program
+      page: programme-gem
+admission:
+  surtitre: Excellence High Schools and UM6P
   titre:
-    avant: By Your
-    valeur: Program
+    avant: You Apply for Your Scholarship
+    valeur: During Admission
     apres: ""
-  entete: Document
-  lignes:
-    - libelle: Transcripts
-      precision: Last 2 years
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: Cover Letter
-      precision: ""
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: Proof of Family Income
-      precision: Income, household composition
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: LM6E Enrollment Certificate
-      precision: ""
-      lycee: true
-      um6p: false
-      gef: false
-      gem: false
-    - libelle: UM6P Admission Letter
-      precision: ""
-      lycee: false
-      um6p: true
-      gef: false
-      gem: false
-    - libelle: Grande École Admission Letter
-      precision: Or conditional application
-      lycee: false
-      um6p: false
-      gef: true
-      gem: true
-    - libelle: CPGE Results or Equivalent
-      precision: ""
-      lycee: false
-      um6p: false
-      gef: true
-      gem: true
-faq:
-  surtitre: Frequently Asked Questions
+  etapes:
+    - titre: Apply to the school
+      texte: "When admissions open, create your account and submit your academic application."
+    - titre: Estimate your scholarship percentage
+      texte: "Fill out a form on your family situation and household income. You will receive an estimated percentage based on the information you provide."
+    - titre: Submit your scholarship application
+      texte: "Apply online with the scholarship application form, signed, with the signature certified, and all supporting documents."
+    - titre: Receive your final scholarship percentage
+      texte: "The school will notify you. You then confirm your enrollment."
+  note: "Good to know: your estimated percentage is based on the information you provide; your final percentage is based on your supporting documents. It may be revised after FIRSI's review."
+grandes_ecoles:
+  surtitre: Top Engineering Schools in France and Morocco
   titre:
-    avant: Your
-    valeur: Questions
+    avant: You Apply
+    valeur: Directly to FIRSI
     apres: ""
-  questions:
-    - question: "Can I apply if I don't have my admission yet?"
-      reponse: "For certain programs (GEF, GEM), a conditional application is possible. The scholarship will be finalized upon presentation of the official admission letter."
-    - question: "Can I apply to multiple programs at the same time?"
-      reponse: "No. Only one application at a time. Choose the program that best matches your academic plans."
-    - question: "What nationality is required?"
-      reponse: "FIRSI scholarships are intended for students of Moroccan nationality."
-  lien:
-    texte: See All Frequently Asked Questions
-    page: faq
+  etapes:
+    - titre: Submit your scholarship application
+      texte: "As soon as admissions open, create your account and submit your application: the scholarship application form, signed, with the signature certified, and supporting documents."
+    - titre: Send your admission documents
+      texte: "While your application is under review, upload your school's final offer of admission (France) or your certificate of enrollment (Morocco)."
+    - titre: Receive the decision
+      texte: "FIRSI will notify you of the outcome."
+question:
+  titre:
+    avant: Have a
+    valeur: Question
+    apres: "?"
+  texte: Check our FAQ or contact us.
+  boutons:
+    - texte: View the FAQ
+      icone: fa-question-circle
+      page: faq
+    - texte: Contact Us
+      icone: fa-envelope
+      page: contact
 ---

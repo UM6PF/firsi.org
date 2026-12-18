@@ -17,12 +17,14 @@ section: fondation
 {%- for g in groupes %}
 {%- assign premier_groupe = forloop.first %}
       <div class="mb-5" data-editable="array-item">
+{%- if g.titre != blank %}
         <p class="fr-label" data-editable="text" data-type="span" data-prop="titre">{{ g.titre }}</p>
+{%- endif %}
         <div data-editable="array" data-prop="questions" style="display:contents">
 {%- for q in g.questions %}
         <div class="fr-faq-item{% if premier_groupe and forloop.first %} open{% endif %}" data-editable="array-item">
           <div class="fr-faq-q" onclick="toggleFaq(this)"><editable-text data-type="span" data-prop="question">{{ q.question }}</editable-text><i class="fas fa-plus"></i></div>
-          <div class="fr-faq-a" data-editable="text" data-type="text" data-prop="reponse">{{ q.reponse }}</div>
+          <div class="fr-faq-a" data-editable="text" data-type="text" data-prop="reponse">{{ q.reponse | escape | newline_to_br }}</div>
         </div>
 {%- endfor %}
         </div>

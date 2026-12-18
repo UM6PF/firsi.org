@@ -31,9 +31,9 @@ formulaire:
     vide: — Select your profile
     options:
       - valeur: candidat
-        libelle: Applicant / future Scholar
+        libelle: Applicant / future scholarship recipient
       - valeur: boursier
-        libelle: Current Scholar
+        libelle: Current scholarship recipient
       - valeur: alumni
         libelle: Alumni
       - valeur: entreprise
@@ -94,7 +94,7 @@ coordonnees:
     apres: ""
   cartes:
     - id: card-bourses
-      categorie: "Applicants & Scholars"
+      categorie: "Applicants & Scholarship Recipients"
       equipe: Scholarships Team
       email: equipebourses@firsi.org
       horaires: Mon–Fri, 9am–5pm (Rabat time)

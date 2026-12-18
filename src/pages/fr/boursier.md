@@ -1,94 +1,110 @@
 ---
 layout: pages/boursier.liquid
-title: Espace boursier | FIRSI
+title: Boursiers | FIRSI
 seo:
-  description: "Espace boursier FIRSI : l'accompagnement apporté par la fondation, vos engagements, les trois temps de votre parcours et les réponses aux questions pratiques."
+  description: "Lycéens, élèves de classes préparatoires, étudiants à l'UM6P et dans les grandes écoles d'ingénieurs : découvrez les boursiers de la FIRSI et les établissements où ils étudient."
 breadcrumb:
-  current: Espace boursier
+  current: Boursiers
 hero:
-  etiquette: Espace boursier
+  etiquette: Boursiers
   titre:
-    avant: Bienvenue dans votre
-    valeur: espace boursier
+    avant: Des talents qui
+    valeur: ouvrent la voie
     apres: ""
-  texte: Vous faites partie de la communauté FIRSI. Retrouvez ici tout ce dont vous avez besoin pour avancer sereinement dans votre parcours.
-engagement:
-  surtitre: Votre parcours
+  texte: "Lycéens, élèves de classes préparatoires, étudiants à l'UM6P ou dans les grandes écoles d'ingénieurs au Maroc et en France : les boursiers de la FIRSI ont en commun l'excellence et la détermination. Sélectionnés pour leur mérite et soutenus lorsque leurs ressources ne suffisent pas, ils construisent des parcours d'exception et ouvrent la voie à ceux qui les suivent."
+# Carte des établissements : masquée (afficher: false) en attendant la liste des écoles par boursier.
+# Programmes : lycees, um6p, gef, gem.
+carte:
+  afficher: false
   titre:
-    avant: La FIRSI vous accompagne
-    valeur: à chaque étape
+    avant: Où étudient
+    valeur: nos boursiers
     apres: ""
-  texte: "Obtenir une bourse n'est que le début. C'est un engagement à double sens : la FIRSI met à votre disposition un accompagnement complet, et attend en retour votre pleine implication dans la vie de la communauté."
-  apports:
-    titre: Ce que la FIRSI apporte
-    elements:
-      - texte: Soutien financier
-      - texte: Ateliers soft-skills & professionnel
-      - texte: Intégration à l'étranger
-      - texte: Suivi administratif dédié
-      - texte: Communauté alumni
-  attentes:
-    titre: Ce qu'on attend de vous
-    elements:
-      - icone: fa-users
-        texte: Participer activement aux activités communautaires (ateliers, événements, rencontres avec les alumni)
-      - icone: fa-file-signature
-        texte: Respecter les échéances administratives (justificatifs, renouvellement de dossier)
-      - icone: fa-star
-        texte: Représenter dignement la fondation dans votre école et à l'international
-parcours:
-  surtitre: Votre trajectoire
+  texte: "Du lycée aux grandes écoles d'ingénieurs, nos boursiers étudient dans des établissements d'excellence, au Maroc comme en France. Explorez la carte par programme."
+  filtres:
+    - cle: tous
+      libelle: Tous
+    - cle: um6p
+      libelle: UM6P
+    - cle: lycees
+      libelle: Lycées Mohammed VI d'Excellence
+    - cle: gef
+      libelle: Grandes Écoles FR
+    - cle: gem
+      libelle: Grandes Écoles MA
+  etablissements:
+    - nom: Université Mohammed VI Polytechnique
+      ville: Benguerir
+      programme: um6p
+    - nom: Lycée Mohammed VI d'Excellence (LM6E)
+      ville: Benguerir
+      programme: lycees
+    - nom: LYDEX
+      ville: Rabat
+      programme: lycees
+    - nom: Lycée d'Excellence de Laâyoune
+      ville: Laâyoune
+      programme: lycees
+    - nom: École polytechnique
+      ville: Palaiseau
+      programme: gef
+    - nom: CentraleSupélec
+      ville: Gif-sur-Yvette
+      programme: gef
+    - nom: École nationale des ponts et chaussées
+      ville: Champs-sur-Marne
+      programme: gef
+    - nom: IMT Atlantique
+      ville: Brest, Nantes, Rennes
+      programme: gef
+    - nom: Centrale Nantes
+      ville: Nantes
+      programme: gef
+    - nom: Grenoble INP - Ensimag
+      ville: Grenoble
+      programme: gef
+    - nom: Mines Nancy
+      ville: Nancy
+      programme: gef
+    - nom: École Mohammadia d'ingénieurs (EMI)
+      ville: Rabat
+      programme: gem
+    - nom: École Hassania des travaux publics (EHTP)
+      ville: Casablanca
+      programme: gem
+# Talents FIRSI : le bloc s'affiche automatiquement à partir de 6 portraits (voir « Brief FIRSI Talent »).
+talents:
+  minimum: 6
   titre:
-    avant: Un parcours en
-    valeur: trois temps
+    avant: Talents
+    valeur: FIRSI
     apres: ""
-  etapes:
-    - icone: fa-door-open
-      titre: Année 1 — Intégration
-      texte: Accueil dans la communauté FIRSI, référent dédié et premiers ateliers d'accompagnement.
-    - icone: fa-chart-line
-      titre: Année 2 — Consolidation
-      texte: Suivi renforcé, participation aux activités communautaires et ouverture aux opportunités (mobilité, stages selon programme).
-    - icone: fa-graduation-cap
-      titre: Année 3 — Transition
-      texte: Préparation à l'insertion professionnelle, entrée dans le réseau alumni et bilan de parcours.
-a_savoir:
-  surtitre: Questions fréquentes
-  titre:
-    avant: À
-    valeur: savoir
-    apres: ""
-  questions:
-    - question: "Comment se passe le versement de ma bourse ?"
-      reponse: "Les modalités de versement dépendent de votre programme. Votre conseiller vous les précise à l'intégration."
-    - question: "Quels justificatifs dois-je fournir, et à quelle fréquence ?"
-      reponse: "Un dossier de renouvellement est demandé chaque année. Le détail des pièces vous est communiqué par votre conseiller."
-    - question: "Qui contacter en cas de difficulté ?"
-      reponse: "Académique, financière ou personnelle — votre conseiller est votre premier point de contact, quelle que soit la nature de la difficulté."
-    - question: "Que se passe-t-il si je change d'école ou de filière ?"
-      reponse: "Contactez votre conseiller avant toute démarche : un changement peut avoir un impact sur les conditions de votre bourse."
-  contact:
-    texte: "Une autre question ?"
-    lien: Contactez votre conseiller
-    page: contact
-cta:
-  surtitre: Accompagnement
-  titre:
-    avant: Découvrez tous les services
-    valeur: qui vous sont dédiés
-  texte: Ateliers, préparation professionnelle, intégration à l'étranger, suivi administratif et initiatives communautaires — tout est détaillé sur la page d'accompagnement.
-  bouton:
-    texte: Voir mon accompagnement
+  texte: "Prix, projets de recherche, initiatives entrepreneuriales : découvrez des boursiers qui font avancer leur domaine."
+  lire: Lire son parcours
+  fermer: Fermer
+  q_parcours: Mon parcours
+  q_projet: Mon projet
+  q_bourse: Ce que la bourse FIRSI a changé
+  # Modèle d'un portrait :
+  # - nom: Prénom Nom
+  #   photo: /assets/img/uploads/talents/prenom-nom.jpg
+  #   etablissement: Établissement
+  #   programme: Programme FIRSI
+  #   realisation: Réalisation en une phrase
+  #   citation: Citation courte, 20 mots maximum
+  #   parcours: Trois ou quatre phrases
+  #   projet: Trois ou quatre phrases
+  #   bourse: Deux ou trois phrases
+  portraits: []
+renvois:
+  - icone: fa-hands-helping
+    titre: Notre accompagnement
+    texte: "Ateliers, rencontres et préparation à la vie professionnelle : découvrez ce que la FIRSI propose à ses boursiers."
+    bouton: Découvrir
     page: accompagnement
-  bouton_2:
-    texte: Contacter mon conseiller
-    page: contact
-barre:
-  texte: Espace boursier FIRSI
-  bouton:
-    texte: Mon accompagnement
-    page: accompagnement
-  bouton_2:
-    texte: Contacter mon conseiller
-    page: contact
+  - icone: fa-users
+    titre: Le réseau alumni
+    texte: "Et après ? Nos anciens boursiers forment un réseau présent au Maroc et à l'international."
+    bouton: Explorer le réseau
+    page: alumni
 ---

@@ -2,7 +2,7 @@
 layout: pages/alumni.liquid
 title: Alumni | FIRSI
 seo:
-  description: "Les alumni FIRSI sont ingénieurs, chercheurs et entrepreneurs dans plus de 15 pays. Découvrez le réseau et comment vous impliquer : intervenir, recruter, témoigner, parrainer."
+  description: "Les alumni FIRSI sont ingénieurs, chercheurs et entrepreneurs. Découvrez le réseau et comment vous impliquer : intervenir, recruter, témoigner, parrainer."
 breadcrumb:
   parents: []
   current: Alumni
@@ -13,8 +13,9 @@ hero:
     avant: Nos alumni
     valeur: font la différence
     apres: ""
-  texte: Diplômés grâce à la FIRSI, ils sont aujourd'hui ingénieurs, chercheurs, entrepreneurs, dans plus de 15 pays à travers le monde.
+  texte: Diplômés grâce à la FIRSI, ils sont aujourd'hui ingénieurs, chercheurs et entrepreneurs.
 reseau:
+  masquer: true
   surtitre: Réseau mondial
   titre:
     avant: Nos alumni

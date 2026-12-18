@@ -26,12 +26,13 @@ hero:
 intro:
   surtitre: The Program
   titre:
-    avant: A Platform for Experimentation
-    valeur: at the Heart of Africa
+    avant: The Right to Education,
+    valeur: a Future for All
     apres: ""
   paragraphes:
-    - texte: "UM6P is an institution focused on applied research and innovation. Turned toward Africa, it aims to rank among the world's leading universities in these fields. Its founding campus, located in the town of Benguerir, sits at the heart of Mohammed VI Green City."
-    - texte: "More than a traditional academic institution, UM6P is a platform for experimentation and a pool of opportunity — the school of life — committed to an innovative teaching approach that puts hands-on, experiential learning at the heart of its curriculum. UM6P offers a broad range of programs — undergraduate and graduate — built to international standards and backed by cutting-edge research."
+    - texte: "Mohammed VI Polytechnic University is an Africa-focused university dedicated to applied research and innovation. Hands-on learning lies at the heart of its programs, on its Benguerir campus within Mohammed VI Green City."
+    - texte: "True to its social commitment, the Ibn Rochd Foundation for Science and Innovation awards need-based scholarships to deserving students to pursue their studies there."
+    - texte: "Students must apply for the scholarship. To be eligible, applicants must be financially dependent on their parents and must not receive any other scholarship or financial aid from a public or private organization."
   image: /assets/img/programme-um6p.jpg
   image_alt: UM6P Campus — Benguerir
 cartes:

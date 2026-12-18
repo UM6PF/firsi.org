@@ -27,8 +27,6 @@ chiffres:
       libelle: à l'international
     - nombre: "7"
       libelle: grandes écoles partenaires en France
-    - nombre: "2020"
-      libelle: année de création
 # Compteurs animés : valeur finale (nombre), suffixe affiché après le nombre, durée de l'animation en millisecondes.
 compteurs:
   - valeur: 4910

@@ -26,12 +26,13 @@ hero:
 intro:
   surtitre: Le programme
   titre:
-    avant: Une plateforme d'expérimentation
-    valeur: au cœur de l'Afrique
+    avant: Le droit à l'éducation,
+    valeur: un avenir pour tous
     apres: ""
   paragraphes:
-    - texte: "L'UM6P est une institution orientée vers la recherche appliquée et l'innovation. Tournée vers l'Afrique, elle ambitionne de se placer parmi les universités mondialement reconnues dans ces domaines. Son campus fondateur, situé dans la commune de Benguerir, est au cœur de la Ville Verte Mohammed VI."
-    - texte: "Plus qu'une institution académique classique, l'UM6P est une plateforme d'expérimentation et un vivier d'opportunités — l'école de la vie — engagée dans une démarche pédagogique innovante qui place l'apprentissage par l'expérimentation et la pratique au cœur de sa formation. L'UM6P propose une offre large — Post Bac et Graduate — aux standards internationaux, adossée à une recherche de pointe."
+    - texte: "L'Université Mohammed VI Polytechnique est une université tournée vers l'Afrique, orientée vers la recherche appliquée et l'innovation. Elle place l'apprentissage par la pratique au cœur de sa formation, sur son campus de Benguerir, au sein de la Ville Verte Mohammed VI."
+    - texte: "Fidèle à son engagement social, la Fondation Ibn Rochd pour les Sciences et l'Innovation accorde aux étudiants méritants une bourse pour y poursuivre leurs études, sous conditions de ressources."
+    - texte: "Elle est attribuée sur demande de l'étudiant. Pour être éligible, celui-ci doit être financièrement dépendant de ses parents et ne bénéficier d'aucune autre bourse ou aide financière d'un organisme public ou privé."
   image: /assets/img/programme-um6p.jpg
   image_alt: Campus UM6P — Benguérir
 cartes:

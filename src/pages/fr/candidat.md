@@ -3,108 +3,91 @@ layout: pages/candidat.liquid
 title: Candidater | FIRSI
 body_class: ""
 seo:
-  description: "Comment candidater aux bourses FIRSI : les 4 étapes du processus, les critères d'éligibilité, les documents requis par programme et les réponses à vos questions."
+  description: "Candidater à une bourse FIRSI : trouvez votre programme (lycées d'excellence, UM6P, grandes écoles d'ingénieurs en France et au Maroc) et suivez les étapes de votre demande."
 breadcrumb:
   current: Candidater
 hero:
-  etiquette: Candidature
+  etiquette: Candidater
   titre:
-    avant: Comment
-    valeur: candidater
+    avant: Votre bourse FIRSI
+    valeur: commence ici
+    apres: ""
+  texte: "La FIRSI accompagne des élèves et des étudiants méritants, du lycée aux grandes écoles d'ingénieurs. Les bourses sont attribuées selon deux critères : le mérite et les ressources de la famille. Trouvez votre programme et suivez les étapes."
+programmes:
+  surtitre: Votre programme
+  titre:
+    avant: Quel programme
+    valeur: pour vous
     apres: "?"
-  texte: Le processus, les critères et les documents requis — tout ce qu'il faut savoir avant de déposer votre dossier.
-etapes:
-  surtitre: Processus
-  titre:
-    avant: Les 4 étapes de
-    valeur: la candidature
-    apres: ""
-  elements:
-    - titre: Ouverture de la plateforme
-      texte: La plateforme de candidature ouvre selon un calendrier propre à chaque programme. Suivez nos actualités pour être informé dès l'ouverture.
-    - titre: Constitution du dossier
-      texte: Remplissez le formulaire en ligne et joignez les pièces justificatives. Les documents varient selon le programme — consultez le tableau ci-dessous.
-    - titre: Traitement des dossiers
-      texte: Le Comité de Sélection examine chaque dossier. Les candidats présélectionnés sont convoqués à un entretien individuel.
-    - titre: Communication des résultats
-      texte: Chaque candidat reçoit une réponse individuelle par email. En cas d'admission, un délai de confirmation est accordé.
-criteres:
-  surtitre: Critères d'éligibilité
-  titre:
-    avant: Ce que nous
-    valeur: recherchons
-    apres: ""
   cartes:
-    - icone: fa-star
-      titre: Excellence académique
-      texte: La FIRSI s'adresse aux étudiants qui figurent parmi les meilleurs de leur promotion. L'excellence académique est le premier critère de sélection, quelle que soit la filière ou l'établissement visé.
-    - icone: fa-users
-      titre: Situation sociale
-      texte: La bourse est prioritairement destinée aux étudiants dont la situation familiale ne permet pas de financer leurs études dans les meilleures conditions. Le mérite seul ne suffit pas d'obstacles financiers.
-documents:
-  surtitre: Documents requis
+    - icone: fa-school
+      titre: J'entre dans un lycée d'excellence
+      texte: "Pour les élèves admis au LM6E, au LYDEX Rabat ou au Lycée d'Excellence de Laâyoune."
+      candidater_texte: Candidater →
+      candidater_url: ""
+      decouvrir_texte: Découvrir le programme
+      page: programme-lycee
+    - icone: fa-university
+      titre: J'intègre l'UM6P
+      texte: "Pour les candidats présélectionnés par l'Université Mohammed VI Polytechnique."
+      candidater_texte: Candidater →
+      candidater_url: ""
+      decouvrir_texte: Découvrir le programme
+      page: programme-um6p
+    - icone: fa-graduation-cap
+      titre: J'intègre une grande école d'ingénieurs en France
+      texte: "Pour les lauréats des classes préparatoires admis sur concours dans une école éligible."
+      candidater_texte: Candidater →
+      candidater_url: ""
+      decouvrir_texte: Découvrir le programme
+      page: programme-gef
+    - icone: fa-user-graduate
+      titre: J'intègre une grande école d'ingénieurs au Maroc
+      texte: "Pour les lauréats des classes préparatoires du LM6E admis via le Concours national commun."
+      candidater_texte: Candidater →
+      candidater_url: ""
+      decouvrir_texte: Découvrir le programme
+      page: programme-gem
+admission:
+  surtitre: Lycées d'excellence et UM6P
   titre:
-    avant: Selon votre
-    valeur: programme
+    avant: Votre demande se fait
+    valeur: pendant l'admission
     apres: ""
-  entete: Document
-  lignes:
-    - libelle: Relevés de notes
-      precision: 2 dernières années
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: Lettre de motivation
-      precision: ""
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: Justificatifs de ressources familiales
-      precision: Revenus, composition du foyer
-      lycee: true
-      um6p: true
-      gef: true
-      gem: true
-    - libelle: Attestation de scolarité au LM6E
-      precision: ""
-      lycee: true
-      um6p: false
-      gef: false
-      gem: false
-    - libelle: Lettre d'admission UM6P
-      precision: ""
-      lycee: false
-      um6p: true
-      gef: false
-      gem: false
-    - libelle: Lettre d'admission grande école
-      precision: Ou candidature conditionnelle
-      lycee: false
-      um6p: false
-      gef: true
-      gem: true
-    - libelle: Résultats CPGE ou équivalent
-      precision: ""
-      lycee: false
-      um6p: false
-      gef: true
-      gem: true
-faq:
-  surtitre: Questions fréquentes
+  etapes:
+    - titre: Candidatez à l'établissement
+      texte: "À l'ouverture des admissions, créez votre compte et déposez votre dossier académique."
+    - titre: Simulez votre taux de bourse
+      texte: "Remplissez un formulaire sur la situation familiale et les ressources du foyer. Un taux indicatif vous est communiqué sur la base de vos déclarations."
+    - titre: Déposez votre dossier de bourse
+      texte: "En ligne, avec le formulaire de demande signé et légalisé et l'ensemble des pièces justificatives."
+    - titre: Recevez votre taux définitif
+      texte: "L'établissement vous le communique. Vous confirmez ensuite votre inscription."
+  note: "Bon à savoir : le taux simulé repose sur vos déclarations, le taux définitif sur vos justificatifs. Il peut être révisé après le contrôle FIRSI."
+grandes_ecoles:
+  surtitre: Grandes écoles en France et au Maroc
   titre:
-    avant: Vos
-    valeur: questions
+    avant: Votre demande se fait
+    valeur: auprès de la FIRSI
     apres: ""
-  questions:
-    - question: "Peut-on candidater si on n'a pas encore son admission ?"
-      reponse: "Pour certains programmes (GEF, GEM), une candidature conditionnelle est possible. La bourse sera finalisée sur présentation de la lettre d'admission officielle."
-    - question: "Peut-on postuler à plusieurs programmes en même temps ?"
-      reponse: "Non. Un seul dossier à la fois. Choisissez le programme qui correspond le mieux à votre projet académique."
-    - question: "Quelle est la nationalité requise ?"
-      reponse: "Les bourses FIRSI sont destinées aux étudiants de nationalité marocaine."
-  lien:
-    texte: Voir toutes les questions fréquentes
-    page: faq
+  etapes:
+    - titre: Déposez votre dossier de bourse
+      texte: "Dès l'ouverture des admissions, créez votre compte et soumettez votre dossier : formulaire de demande signé et légalisé, et pièces justificatives."
+    - titre: Transmettez votre admission
+      texte: "Pendant l'étude de votre dossier, chargez la proposition d'admission définitive de votre école (France) ou votre attestation d'inscription (Maroc)."
+    - titre: Recevez la décision
+      texte: "La FIRSI vous communique le résultat."
+question:
+  titre:
+    avant: Une
+    valeur: question
+    apres: "?"
+  texte: Consultez notre FAQ ou écrivez-nous.
+  boutons:
+    - texte: Voir la FAQ
+      icone: fa-question-circle
+      page: faq
+    - texte: Nous contacter
+      icone: fa-envelope
+      page: contact
 ---
