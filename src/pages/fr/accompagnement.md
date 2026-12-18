@@ -22,13 +22,13 @@ services:
     texte: Prise de parole, leadership, gestion du stress, travail en équipe — des compétences transversales qui font la différence dans les grandes écoles et sur le marché du travail.
   - icone: fa-briefcase
     titre: Préparation professionnelle
-    texte: Coaching CV, simulation d'entretiens et mise en relation directe avec des entreprises partenaires pour vos stages et votre premier emploi.
+    texte: Coaching CV, simulation d'entretiens et mise en relation directe avec des entreprises partenaires ou des alumni pour vos stages et votre premier emploi.
   - icone: fa-globe-europe
-    titre: Intégration à l'étranger
-    texte: Guide d'accueil, aide au logement, ouverture de compte bancaire, assurance santé — et mise en contact avec les boursiers FIRSI présents dans votre ville.
+    titre: Intégration
+    texte: Partenaires d'intégration, journée d'accueil à la rentrée, rencontres dans votre établissement, lien avec les boursiers de votre ville et accès à un réseau de 2 000 alumni.
   - icone: fa-file-alt
     titre: Suivi administratif
-    texte: Un conseiller dédié pour chaque boursier — gestion des dossiers de reconduction, suivi des versements, accompagnement dans les démarches visa et titre de séjour.
+    texte: Une équipe dédiée aux boursiers — suivi des dossiers, documentation, versements de la bourse et réponse à vos questions tout au long de votre parcours.
 initiatives:
   surtitre: Nos initiatives
   titre:

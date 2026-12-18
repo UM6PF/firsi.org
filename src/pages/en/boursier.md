@@ -1,15 +1,15 @@
 ---
 layout: pages/boursier.liquid
-title: Scholar Portal | FIRSI
+title: Scholarship Recipient Portal | FIRSI
 seo:
-  description: "FIRSI Scholar Portal: the support the Foundation provides, what is expected from you, the three stages of your journey and answers to practical questions."
+  description: "FIRSI Scholarship Recipient Portal: the support the Foundation provides, what is expected from you, the three stages of your journey and answers to practical questions."
 breadcrumb:
-  current: Scholar Portal
+  current: Scholarship Recipient Portal
 hero:
-  etiquette: Scholar Portal
+  etiquette: Scholarship Recipient Portal
   titre:
     avant: Welcome to Your
-    valeur: Scholar Portal
+    valeur: Scholarship Recipient Portal
     apres: ""
   texte: You're part of the FIRSI community. Find everything you need here to move forward with confidence in your journey.
 engagement:
@@ -72,11 +72,11 @@ a_savoir:
     lien: Contact your advisor
     page: contact
 cta:
-  surtitre: "Support & Mentoring"
+  surtitre: "Our Support"
   titre:
     avant: Discover All the Services
     valeur: Available to You
-  texte: "Workshops, career preparation, support settling abroad, administrative follow-up, and community initiatives — it's all detailed on the Support & Mentoring page."
+  texte: "Workshops, career preparation, support settling abroad, administrative follow-up, and community initiatives — it's all detailed on the Our Support page."
   bouton:
     texte: See My Support Services
     page: accompagnement
@@ -84,7 +84,7 @@ cta:
     texte: Contact My Advisor
     page: contact
 barre:
-  texte: FIRSI Scholar Portal
+  texte: FIRSI Scholarship Recipient Portal
   bouton:
     texte: My Support Services
     page: accompagnement

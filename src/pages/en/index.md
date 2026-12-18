@@ -2,7 +2,7 @@
 layout: pages/index.liquid
 title: Home | FIRSI
 seo:
-  description: "FIRSI, affiliated with UM6P, supports high-achieving students through scholarships on their way to the top scientific programs in Morocco and abroad."
+  description: "FIRSI, affiliated with UM6P, supports high-achieving students through scholarships on their way to the top engineering schools in Morocco and abroad."
 hero:
   image: /assets/img/accueil-etudiantes.jpg
   image_alt: UM6P Students
@@ -12,7 +12,7 @@ hero:
     avant: That Will Build
     valeur: Tomorrow's Africa
     apres: ""
-  texte: Affiliated with Mohammed VI Polytechnic University, FIRSI supports high-achieving students on their way to the top scientific programs in Morocco and abroad.
+  texte: Affiliated with Mohammed VI Polytechnic University, FIRSI supports high-achieving students on their way to the top engineering schools in Morocco and abroad.
   bouton_principal:
     texte: Apply for a Scholarship
     icone: fa-graduation-cap
@@ -27,7 +27,7 @@ profils:
     - texte: I'm an Applicant
       icone: fa-user-graduate
       page: candidat
-    - texte: I'm a Scholar
+    - texte: I'm a Scholarship Recipient
       icone: fa-award
       page: boursier
     - texte: I'm an Alum
@@ -73,28 +73,28 @@ programmes:
       lien_texte: Discover
       page: programme-lycee
     - titre: UM6P
-      texte: Scholarships to join Mohammed VI Polytechnic University, Africa's leading institution in the sciences.
+      texte: Attend Mohammed VI Polytechnic University, a hub of excellence training a new generation of committed leaders.
       badge: UM6P
       image: /assets/img/um6p.png
       image_alt: UM6P
       lien_texte: Discover
       page: programme-um6p
     - titre: French Engineering Schools
-      texte: Comprehensive support to join France's top engineering schools.
+      texte: Attend France's top engineering schools, world-renowned institutions training tomorrow's engineers and decision-makers.
       badge: GEF
       image: /assets/img/19-fondationibnrochd-min.jpg
       image_alt: French Engineering Schools
       lien_texte: Discover
       page: programme-gef
     - titre: Moroccan Engineering Schools
-      texte: Support to join Morocco's top engineering schools.
+      texte: Attend Morocco's top engineering schools, the foundation for a generation of engineers serving Morocco.
       badge: GEM
       image: /assets/img/ecole-mohammadia-ingenieurs-rabat.jpg
       image_alt: École Mohammadia d'Ingénieurs, Rabat
       lien_texte: Discover
       page: programme-gem
 temoignages_section:
-  surtitre: Journeys Series
+  surtitre: Journeys
   titre:
     avant: From LM6E to
     valeur: Top Engineering Schools
@@ -141,7 +141,7 @@ partenaires:
     avant: Our
     valeur: Academic Partners
     apres: ""
-  texte: A network of French and Moroccan schools that welcome our Scholars and share our vision of excellence.
+  texte: A network of French and Moroccan schools that welcome our scholarship recipients and share our vision of excellence.
   lien:
     texte: View All Our Partners
     page: partenaires

@@ -15,7 +15,7 @@ hero:
     avant: Moroccan
     valeur: Engineering Schools
     apres: ""
-  texte: "FIRSI supports LM6E CPGE graduates who choose to build their future in Morocco — joining the country's leading engineering schools through the Concours National Commun (national entrance exam)."
+  texte: "FIRSI supports students who join Morocco's top engineering schools — leading institutions training engineers to drive the Kingdom's development."
   boutons:
     - texte: Apply
       icone: fa-graduation-cap
@@ -26,24 +26,25 @@ hero:
 intro:
   surtitre: The Program
   titre:
-    avant: Excellence
-    valeur: Rooted in Morocco
+    avant: From Preparatory Classes
+    valeur: to Morocco's Top Engineering Schools
     apres: ""
   paragraphes:
-    - texte: "The GEM program is open to LM6E preparatory class graduates admitted through the Concours National Commun (CNC) into the first year of a Moroccan engineering school. Choosing to stay in Morocco is an act of conviction."
-    - texte: "FIRSI supports this choice with the same ambition as its international programs, providing financial support to these students over three years of study — so that merit alone determines their path, not their resources."
+    - texte: "EMI, EHTP… Through the GEM program, FIRSI supports top LM6E students who choose to pursue their engineering studies in Morocco."
+    - texte: "The GEM scholarship is open to graduates of LM6E's preparatory classes who are admitted through the Concours National Commun (CNC), Morocco's national entrance exam, to the first year of a leading Moroccan engineering school. It is awarded on two criteria: merit, demonstrated by admission, and family income."
+    - texte: "The scholarship is maintained for the full duration of the engineering program, provided the student continues to achieve excellent results and the family's financial situation remains stable."
   image: /assets/img/programme-gem-emi.jpg
   image_alt: École Mohammadia d'Ingénieurs, Rabat
 cartes:
-  - icone: fa-graduation-cap
-    titre: Who Can Apply
-    texte: "LM6E CPGE graduates admitted through the Concours National Commun (CNC) into the first year of a Moroccan engineering school."
+  - icone: fa-map-marker-alt
+    titre: A Future Built in Morocco
+    texte: "Studying at a leading Moroccan engineering school means developing your skills close to the country's major projects in industry, energy, infrastructure, and digital technology."
+  - icone: fa-university
+    titre: Renowned Schools
+    texte: "GEM scholarship recipients join schools known for the rigor of their programs and their close ties with Moroccan companies and institutions."
   - icone: fa-hand-holding-usd
-    titre: What the Scholarship Covers
-    texte: "The GEM Scholarship provides MAD 6,334 per year, paid over 3 years. It is suspended in cases of grade repetition, gap years, dropping out, or changing programs."
-  - icone: fa-chart-bar
-    titre: The Program in Numbers
-    texte: "183 GEM Scholars in 2026-2027, 52% of them women, including 74 new Scholars. 281 alumni in the FIRSI network."
+    titre: What the FIRSI Scholarship Covers
+    texte: "Each year, the scholarship provides a study allowance, equivalent to Morocco's national higher education grant, for the full duration of the engineering program."
 cta:
   style: clair
   surtitre: Application

@@ -46,7 +46,7 @@ cartes:
     titre: A Secure Process
     texte: "The program relies on a secure process: funds are paid directly to UM6P for tuition and loaded onto a student card in installments for living expenses. Money never passes through the student's personal bank account."
 cta:
-  surtitre: Are You a UM6P Scholar?
+  surtitre: Are You a UM6P Scholarship Recipient?
   titre:
     avant: Get in Touch with
     valeur: Your FIRSI Advisor

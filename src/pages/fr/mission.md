@@ -2,7 +2,7 @@
 layout: pages/mission.liquid
 title: Mission | FIRSI
 seo:
-  description: "La Fondation Ibn Rochd pour les Sciences et l'Innovation identifie, accompagne et soutient les jeunes talents marocains vers les meilleures formations scientifiques."
+  description: "La FIRSI s'engage pour l'égalité des chances et la diversité sociale en accordant des bourses aux talents méritants et en leur ouvrant l'accès à des parcours d'excellence."
 breadcrumb:
   parents:
     - label: La fondation
@@ -14,7 +14,7 @@ hero:
     avant: Notre
     valeur: mission
     apres: ""
-  texte: Identifier, accompagner et soutenir les jeunes talents marocains vers les meilleures formations scientifiques, au Maroc et à l'international.
+  texte: La FIRSI s'engage pour l'égalité des chances et la diversité sociale en accordant des bourses aux talents méritants et en leur ouvrant l'accès à des parcours d'excellence.
 intro:
   surtitre: Qui sommes-nous
   titre:

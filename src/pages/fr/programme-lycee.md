@@ -15,7 +15,7 @@ hero:
     avant: Lycées Mohammed VI
     valeur: d'Excellence
     apres: ""
-  texte: "La FIRSI accompagne les élèves les plus méritants du réseau des Lycées d'Excellence — établissements scientifiques et technologiques à campus résidentiel intégré, fruit d'un partenariat public-privé porté par la Fondation OCP."
+  texte: "La FIRSI accompagne les élèves les plus méritants du réseau des Lycées d'Excellence — établissements scientifiques et technologiques à campus résidentiel intégré."
   boutons:
     - texte: Candidater
       icone: fa-graduation-cap
@@ -30,8 +30,9 @@ intro:
     valeur: ancrée au Maroc
     apres: ""
   paragraphes:
-    - texte: "Fondés sur trois convictions fondatrices — excellence académique, dimension sociale et couverture nationale — les Lycées Mohammed VI d'Excellence forment une nouvelle génération de talents marocains vers les meilleures grandes écoles du Maroc et de l'international."
-    - texte: "Leur pédagogie, enrichie d'approches d'inspiration internationale, prépare les élèves aux concours les plus sélectifs. Le Lydex de Benguérir figure régulièrement parmi les établissements enregistrant le plus d'admissions à l'École Polytechnique, aux côtés de classes préparatoires françaises réputées."
+    - texte: "Parce que le mérite et l'excellence sont des valeurs qu'elle partage, la Fondation Ibn Rochd pour les Sciences et l'Innovation accorde une bourse aux élèves admis au LM6E de Benguerir, pour son cycle secondaire qualifiant scientifique et technologique et ses classes préparatoires aux grandes écoles, au LYDEX de Rabat, pour ses parcours d'excellence académique et d'excellence sportive, et au Lycée d'Excellence de Laâyoune, pour son parcours scientifique."
+    - texte: "La demande est intégrée au parcours d'admission. Elle est examinée selon deux critères : les ressources de la famille et le mérite de l'élève, apprécié au regard de ses résultats scolaires et aux concours."
+    - texte: "La bourse est maintenue pour toute la durée des études, sous réserve de l'excellence des résultats et de la stabilité des ressources familiales."
   image: /assets/img/programme-lycee.jpg
   image_alt: Lycée Mohammed VI d'Excellence — Benguérir
 cartes:

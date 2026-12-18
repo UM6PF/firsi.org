@@ -91,14 +91,14 @@
         { "page": "programme-gef", "icon": "fa-graduation-cap", "label": "GEF — French Engineering Schools" },
         { "page": "programme-gem", "icon": "fa-user-graduate", "label": "GEM — Moroccan Engineering Schools" },
         { "page": "pret-etudiant", "icon": "fa-hand-holding-usd", "label": "Student Loan" },
-        { "page": "accompagnement", "icon": "fa-hands-helping", "label": "Support &amp; Mentoring" },
+        { "page": "accompagnement", "icon": "fa-hands-helping", "label": "Our Support" },
         { "sep": true },
         { "heading": true, "page": "entrepreneuriat", "label": "Entrepreneurship &amp; Innovation" },
         { "page": "entrepreneuriat", "icon": "fa-rocket", "label": "Our Initiatives" }
       ]},
       { "id": "communaute", "label": "Our Community", "items": [
         { "page": "chiffres-cles", "icon": "fa-chart-bar", "label": "Key Figures" },
-        { "page": "boursier", "icon": "fa-award", "label": "Scholars" },
+        { "page": "boursier", "icon": "fa-award", "label": "Scholarship Recipients" },
         { "page": "alumni", "icon": "fa-users", "label": "Alumni" }
       ]}
     ],
@@ -127,13 +127,13 @@
           { "page": "programme-gef", "label": "French Engineering Schools" },
           { "page": "programme-gem", "label": "Moroccan Engineering Schools" },
           { "page": "pret-etudiant", "label": "Student Loan" },
-          { "page": "accompagnement", "label": "Support &amp; Mentoring" },
+          { "page": "accompagnement", "label": "Our Support" },
           { "heading": "next", "label": "Entrepreneurship &amp; Innovation" },
           { "page": "entrepreneuriat", "label": "Our Initiatives" }
         ]},
         { "title": "Our Community", "items": [
           { "page": "chiffres-cles", "label": "Key Figures" },
-          { "page": "boursier", "label": "Scholars" },
+          { "page": "boursier", "label": "Scholarship Recipients" },
           { "page": "alumni", "label": "Alumni" }
         ]}
       ],
